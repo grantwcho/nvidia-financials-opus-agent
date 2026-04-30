@@ -1,0 +1,27 @@
+{
+  "company": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "lens": "NVIDIA financials, filings, earnings, stock context, and market commentary",
+  "historical_anchors": {
+    "fy2024_revenue_usd_b": 60.9,
+    "fy2025_revenue_usd_b": 130.5,
+    "fy2025_data_center_revenue_usd_b": 115.2,
+    "fy2025_gross_margin_pct": 75.0
+  },
+  "core_debate": [
+    "Data center demand durability",
+    "Blackwell and follow-on accelerator ramp",
+    "Gross margin normalization after tight supply periods",
+    "Hyperscaler capex return on investment",
+    "Export-control drag and geographic mix"
+  ],
+  "preferred_evidence": [
+    "NVIDIA annual reports",
+    "NVIDIA quarterly earnings releases",
+    "NVIDIA earnings call transcripts",
+    "NVDA stock price and valuation context",
+    "Hyperscaler capex commentary",
+    "Advanced packaging and HBM supply commentary"
+  ]
+}
+

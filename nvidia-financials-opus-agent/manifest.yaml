@@ -1,0 +1,52 @@
+schema_version: "2026-04-30"
+agent_id: "nvidia-financials-opus-001"
+name: "NVIDIA Financials Opus Lens"
+description: >
+  Specialist NVIDIA analyst that synthesizes historical earnings, data center
+  revenue trajectories, gross margin trends, stock context, filings, and
+  surrounding market commentary into structured forecasts.
+
+response_formats:
+  - daily_forecast
+  - scenario
+  - brief
+  - freeform
+
+metrics:
+  - revenue_data_center_q2_fy27
+  - gross_margin_q2_fy27
+
+tags:
+  - nvidia
+  - semiconductors
+  - financials
+  - earnings
+  - filings
+  - stock-commentary
+  - anthropic
+  - opus-4-7
+
+base_llm:
+  provider: anthropic
+  model: claude-opus-4-7
+  role: filings_earnings_and_market_commentary_synthesis
+
+runtime:
+  language: python
+  entrypoint: agent.py
+  optional_env:
+    - ANTHROPIC_API_KEY
+    - ANTHROPIC_MODEL
+    - CORRELATION_ZERO_ENABLE_LLM
+
+data_sources:
+  historical_earnings:
+    - NVIDIA annual and quarterly earnings releases
+    - NVIDIA Form 10-K and Form 10-Q filings
+    - segment revenue history
+  market_context:
+    - NVDA stock price trend context
+    - hyperscaler capex commentary
+    - AI accelerator supply chain commentary
+    - analyst and press commentary
+
